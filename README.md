@@ -82,7 +82,7 @@ Gunakan Termux dari **F-Droid** atau rilis GitHub (versi Play Store sudah usang)
 
 ```bash
 pkg update && pkg install -y python git
-git clone https://github.com/<USERNAME>/killer-wifi.git
+git clone https://github.com/zexpzep-beep/WifiKillerZevxxx.git
 cd killer-wifi
 bash install.sh
 killer-wifi
